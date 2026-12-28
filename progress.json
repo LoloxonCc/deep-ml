@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:53:54.551Z",
+  "generated_at": "2026-12-28T21:54:01.267Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -426,9 +426,9 @@
       "url": "https://www.deep-ml.com/problems/1277",
       "path": "problems/1277-tensor-puzzle-circular-roll-by-one",
       "first_solved_at": "2026-12-28T21:53:53.374Z",
-      "last_pushed_at": "2026-12-28T21:53:53.374Z",
+      "last_pushed_at": "2026-12-28T21:54:00.528Z",
       "language": "python",
-      "lines": 6
+      "lines": 5
     }
   }
 }
