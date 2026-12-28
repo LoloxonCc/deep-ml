@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:32:23.185Z",
+  "generated_at": "2026-12-28T21:32:50.372Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -361,7 +361,7 @@
       "url": "https://www.deep-ml.com/problems/1273",
       "path": "problems/1273-tensor-puzzle-upper-triangular-ones-matrix",
       "first_solved_at": "2026-12-28T21:32:22.504Z",
-      "last_pushed_at": "2026-12-28T21:32:22.504Z",
+      "last_pushed_at": "2026-12-28T21:32:49.684Z",
       "language": "python",
       "lines": 6
     }
