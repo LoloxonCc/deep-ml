@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:51:39.624Z",
+  "generated_at": "2026-12-28T21:53:54.551Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -414,6 +414,19 @@
       "path": "problems/1275-tensor-puzzle-first-order-difference",
       "first_solved_at": "2026-12-28T21:51:38.929Z",
       "last_pushed_at": "2026-12-28T21:51:38.929Z",
+      "language": "python",
+      "lines": 6
+    },
+    "problem:1277": {
+      "kind": "problem",
+      "id": "1277",
+      "title": "Tensor Puzzle: Circular Roll by One",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1277",
+      "path": "problems/1277-tensor-puzzle-circular-roll-by-one",
+      "first_solved_at": "2026-12-28T21:53:53.374Z",
+      "last_pushed_at": "2026-12-28T21:53:53.374Z",
       "language": "python",
       "lines": 6
     }
