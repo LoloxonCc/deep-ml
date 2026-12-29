@@ -8,6 +8,5 @@ def cumsum(a: np.ndarray) -> np.ndarray:
 def compress(g: np.ndarray, v: np.ndarray) -> np.ndarray:
     """Pack v[g] into the front of a zero vector of length len(v)."""
     dest = cumsum(g.astype(int)) - 1
-    j = np.arange(len(v))
     take = g[None, :] & (dest[None, :] == np.arange(len(v))[:, None])
     return (take.astype(v.dtype) * v[None, :]).sum(axis = 1)
